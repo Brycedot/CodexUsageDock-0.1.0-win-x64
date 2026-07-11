@@ -1,0 +1,16 @@
+{
+  "background": "#07101F",
+  "surface": "#0D192B",
+  "surfaceElevated": "#13223A",
+  "border": "#20324C",
+  "text": "#F4F7FB",
+  "muted": "#91A3BA",
+  "green": "#36D399",
+  "orange": "#F59E0B",
+  "red": "#FB5A68",
+  "blue": "#65A8FF",
+  "greenThresholdMaxUsed": 59.999,
+  "orangeThresholdMaxUsed": 84.999,
+  "redThresholdMinUsed": 85
+}
+

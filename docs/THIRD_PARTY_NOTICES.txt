@@ -1,0 +1,13 @@
+Third-Party Notices
+===================
+
+OpenAI Codex CLI
+----------------
+The distribution includes the official @openai/codex Windows CLI binary,
+version 0.143.0, licensed under Apache-2.0.
+
+Project: https://github.com/openai/codex
+License: https://www.apache.org/licenses/LICENSE-2.0
+
+OpenAI and Codex are trademarks of their respective owners. Codex Usage Dock
+is a community application and is not an official OpenAI product.

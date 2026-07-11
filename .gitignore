@@ -1,0 +1,16 @@
+**/bin/
+**/obj/
+node_modules/
+dist/
+artifacts/
+firecrawl/
+backups/
+chrome-extension/
+.codex/
+*.log
+*.jsonl
+task-display.json
+language.txt
+*.user
+*.suo
+.DS_Store
